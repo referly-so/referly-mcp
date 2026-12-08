@@ -35,6 +35,7 @@ Example prompts:
 | Claude Code | `claude mcp add --transport http --scope user referly https://mcp.referly.so/mcp` |
 | Codex | `codex mcp add referly --url https://mcp.referly.so/mcp` |
 | Gemini CLI | `gemini mcp add --scope user --transport http referly https://mcp.referly.so/mcp` |
+| Gemini CLI (extension) | `gemini extensions install https://github.com/referly-so/referly-mcp` |
 | Cursor, VS Code, others | add the server to your MCP config (below) |
 
 ```json

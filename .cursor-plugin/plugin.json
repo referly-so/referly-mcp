@@ -1,0 +1,13 @@
+{
+  "name": "referly",
+  "version": "1.0.1",
+  "description": "Run your Referly affiliate program from Cursor: reports, affiliates, commissions, coupons and payout preparation. Sign in with OAuth; money is never sent from chat.",
+  "author": {
+    "name": "Referly",
+    "email": "support@referly.so"
+  },
+  "homepage": "https://www.referly.so/ai/mcp",
+  "repository": "https://github.com/referly-so/referly-mcp",
+  "keywords": ["affiliate-marketing", "referrals", "commissions", "payouts", "coupons", "mcp"],
+  "logo": "logo.png"
+}

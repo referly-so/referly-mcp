@@ -1,0 +1,10 @@
+{
+  "name": "referly",
+  "version": "1.0.1",
+  "description": "Run your Referly affiliate program from Gemini CLI: reports, affiliates, commissions, coupons and payout preparation. Sign in with OAuth.",
+  "mcpServers": {
+    "referly": {
+      "httpUrl": "https://mcp.referly.so/mcp"
+    }
+  }
+}
